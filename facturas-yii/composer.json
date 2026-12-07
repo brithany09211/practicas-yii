@@ -1,0 +1,25 @@
+{
+    "name": "facturas/facturas-prueba-yii",
+    "description": "Prueba facturas con Yii 2",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": ">=7.4",
+        "yiisoft/yii2": "~2.0.55",
+        "yiisoft/yii2-composer": "^2.0"
+    },
+    "autoload": {
+        "classmap": ["models/", "controllers/"]
+    },
+    "config": {
+        "allow-plugins": {
+            "yiisoft/yii2-composer": true
+        }
+    },
+    "repositories": [
+        {
+            "type": "composer",
+            "url": "https://asset-packagist.org"
+        }
+    ]
+}

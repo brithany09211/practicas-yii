@@ -1,0 +1,6 @@
+RewriteEngine on
+
+# Si el recurso no existe como archivo o carpeta, Yii lo procesa desde index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule . index.php [L]

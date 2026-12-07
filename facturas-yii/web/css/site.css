@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #f3f5f9; color: #172033; font: 16px "Segoe UI", Arial, sans-serif; }
+.contenedor { width: min(1100px, calc(100% - 32px)); margin: 40px auto; }
+.cabecera, .barra-acciones { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.cabecera { margin-bottom: 24px; }
+.sobre-titulo { margin: 0 0 6px; color: #5263d9; font-size: 12px; font-weight: bold; text-transform: uppercase; }
+h1 { margin: 0; font-size: 34px; }
+h1 a { color: inherit; text-decoration: none; }
+.panel { overflow: hidden; margin-bottom: 20px; border: 1px solid #e3e7ef; border-radius: 12px; background: white; box-shadow: 0 8px 26px #1720330d; }
+.barra-acciones { padding: 18px 22px; border-bottom: 1px solid #edf0f5; }
+.barra-acciones h2 { margin: 0; font-size: 20px; }
+.tabla { width: 100%; border-collapse: collapse; }
+.tabla th, .tabla td { padding: 13px 15px; border-bottom: 1px solid #edf0f5; text-align: left; }
+.tabla th { color: #687386; background: #fafbfc; font-size: 12px; text-transform: uppercase; }
+.tabla tr:last-child td { border-bottom: 0; }
+.grid-view { padding: 0 18px 16px; overflow-x: auto; }
+.pagination { display: flex; gap: 8px; padding: 0; list-style: none; }
+.pagination a { padding: 6px 10px; border: 1px solid #dce1ea; border-radius: 6px; color: #35405a; text-decoration: none; }
+.boton { display: inline-block; padding: 9px 13px; border: 1px solid #dce1ea; border-radius: 7px; color: #35405a; background: white; text-decoration: none; cursor: pointer; font: inherit; }
+.boton-principal { border-color: #4c5bd4; color: white; background: #4c5bd4; }
+.rejilla-formulario { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; padding: 24px; }
+.field { margin: 0; }
+.field label { display: block; margin-bottom: 7px; font-weight: 600; }
+.form-control, .campo-input { width: 100%; min-height: 42px; padding: 9px 11px; border: 1px solid #cfd6e2; border-radius: 7px; font: inherit; }
+.has-error .form-control { border-color: #bd3541; }
+.help-block { color: #a52e38; font-size: 13px; }
+.pie-formulario { display: flex; justify-content: flex-end; gap: 10px; padding: 16px 24px; border-top: 1px solid #edf0f5; }
+.aviso { margin-bottom: 16px; padding: 13px 16px; border-radius: 8px; color: #17653f; background: #effaf3; }
+@media (max-width: 650px) { .rejilla-formulario { grid-template-columns: 1fr; } .cabecera { align-items: flex-start; flex-direction: column; } }

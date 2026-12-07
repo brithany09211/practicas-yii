@@ -1,0 +1,12 @@
+#!/usr/bin/env php
+<?php
+// Punto de entrada para comandos de consola, por ejemplo yii migrate.
+defined('YII_DEBUG') or define('YII_DEBUG', true);
+defined('YII_ENV') or define('YII_ENV', 'dev');
+
+require __DIR__ . '/vendor/autoload.php';
+require __DIR__ . '/vendor/yiisoft/yii2/Yii.php';
+
+$config = require __DIR__ . '/config/console.php';
+$applicationClass = 'yii' . chr(92) . 'console' . chr(92) . 'Application';
+(new $applicationClass($config))->run();
